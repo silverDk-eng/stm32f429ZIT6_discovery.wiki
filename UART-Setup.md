@@ -6,5 +6,8 @@
 
 ![image](https://github.com/user-attachments/assets/50ea06ad-3a3b-4497-95dd-1b9e9fd6ed3f)
 
-4. PA2, PA3 for UART2 
-<img width="522" alt="image" src="https://github.com/user-attachments/assets/7181cb32-d435-495a-87a3-47d5cde2565c" />
+3. GPIOA - AHB1 Enable 
+<img width="307" alt="image" src="https://github.com/user-attachments/assets/ba44803c-9d46-4929-8654-4293484dde56" />
+
+<br>4. PA2, PA3 for UART2 
+<br><img width="522" alt="image" src="https://github.com/user-attachments/assets/7181cb32-d435-495a-87a3-47d5cde2565c" />
